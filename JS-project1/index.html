@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>To-Do List</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 500px;
+      margin: 40px auto;
+    }
+
+    input {
+      padding: 10px;
+      width: 100%;
+      margin: 5px 0;
+    }
+
+    button {
+      padding: 10px;
+      width: 100%;
+      margin: 5px 0;
+      width: auto;
+      background: #28a745;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+
+    li {
+      list-style: none;
+      margin: 8px 0;
+      display: grid;
+      grid-template-columns: 25px 1fr auto;
+      gap: 10px;
+      justify-content: space-between;
+      align-items: start;
+      cursor: pointer;
+    }
+
+    li span {
+      word-break: break-word;
+      white-space: normal;
+    }
+
+    .completed {
+      text-decoration: line-through;
+      color: gray;
+    }
+
+    .checkbox {
+        margin-top: 4px;
+      cursor: pointer;
+    }
+
+    button.delete {
+      width: auto;
+      background: red;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>To-Do List</h2>
+
+  <input type="text" id="taskInput" placeholder="Enter a task">
+  <button id="addBtn">Add Task</button>
+
+  <ol id="taskList"></ol>
+
+  <script src="script.js"></script>
+</body>
+</html>
