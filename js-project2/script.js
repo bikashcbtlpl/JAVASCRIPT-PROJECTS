@@ -1,4 +1,5 @@
-const API_KEY = "REMOVED_FOR_SECURITY";
+// Store API_KEY in .env file
+const API_KEY = "YOUR_API_KEY_HERE";
 
 let button = document.getElementById("getWeather");
 let result = document.getElementById("weatherResult");
